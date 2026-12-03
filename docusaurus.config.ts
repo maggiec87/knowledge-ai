@@ -81,6 +81,11 @@ const config: Config = {
           label: 'Career Roadmaps',
           position: 'right',
         },
+        {
+          href: 'https://github.com/maggiec87/knowledge-ai',
+          label: 'GitHub',
+          position: 'right',
+        },
       ],
     },
 

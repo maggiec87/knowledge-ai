@@ -41,8 +41,7 @@ export default function Home(): JSX.Element {
             <p className={styles.heroLead}>From Knowledge Architecture to Enterprise AI Systems</p>
             <div className={styles.heroActions}>
               <Link className="button button--primary button--lg" to="/docs/intro">Start Learning</Link>
-              <Link className="button button--outline button--secondary button--lg" to="/projects">Explore Projects</Link>
-            </div>
+              <Link className="button button--primary button--lg" to="/projects">Explore Projects</Link>            </div>
             <div className={styles.heroMeta}>
               <span>FOUR CAPABILITY LAYERS</span><span className={styles.metaDivider} />
               <span>FOUR CAREER PATHS</span><span className={styles.metaDivider} />
