@@ -1,0 +1,26 @@
+:root {
+  --ifm-color-primary: #087fd1;
+  --ifm-color-primary-dark: #0672bd;
+  --ifm-color-primary-darker: #066bb3;
+  --ifm-color-primary-darkest: #055891;
+  --ifm-color-primary-light: #168fe3;
+  --ifm-color-primary-lighter: #299bed;
+  --ifm-color-primary-lightest: #56b2f5;
+  --ifm-code-font-size: 92%;
+  --ifm-font-family-base: Inter, -apple-system, BlinkMacSystemFont, "Segoe UI", sans-serif;
+  --ifm-heading-font-family: Inter, -apple-system, BlinkMacSystemFont, "Segoe UI", sans-serif;
+}
+[data-theme='dark'] {
+  --ifm-color-primary: #55b4ff;
+  --ifm-color-primary-dark: #36a5ff;
+  --ifm-color-primary-darker: #259bff;
+  --ifm-color-primary-darkest: #0784ed;
+  --ifm-color-primary-light: #74c3ff;
+  --ifm-color-primary-lighter: #8bcaff;
+  --ifm-color-primary-lightest: #b8e0ff;
+}
+.navbar { box-shadow: 0 1px 0 var(--ifm-color-emphasis-200); }
+.footer { font-size: .88rem; }
+.markdown h1:first-child { letter-spacing: -.035em; }
+
+@import url('katex/dist/katex.min.css');

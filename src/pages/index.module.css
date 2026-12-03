@@ -1,0 +1,116 @@
+:root {}
+
+.hero {
+  position: relative;
+  overflow: hidden;
+  min-height: 570px;
+  display: flex;
+  align-items: center;
+  padding: 5.5rem max(7vw, calc((100vw - 1280px) / 2));
+  background:
+    radial-gradient(circle at 82% 45%, rgba(0, 140, 255, .17), transparent 27rem),
+    linear-gradient(125deg, #071629 0%, #0b2540 58%, #0a1a2c 100%);
+  color: #fff;
+}
+.heroInner { position: relative; z-index: 2; max-width: 720px; }
+.eyebrow {
+  color: #168fff;
+  font-size: .72rem;
+  font-weight: 800;
+  letter-spacing: .16em;
+  margin-bottom: 1rem;
+}
+.hero h1 {
+  color: #fff;
+  font-size: clamp(3rem, 6vw, 5.3rem);
+  line-height: 1.02;
+  letter-spacing: -.055em;
+  margin-bottom: 1.4rem;
+}
+.hero h1 span { color: #62b6ff; }
+.heroLead { color: #dcecff; font-size: 1.22rem; font-weight: 600; margin-bottom: .55rem; }
+.heroChinese { color: #a9bfd5; font-size: .98rem; max-width: 610px; line-height: 1.8; }
+.heroActions { display: flex; flex-wrap: wrap; gap: .8rem; margin-top: 2rem; }
+.heroMeta { display: flex; flex-wrap: wrap; align-items: center; gap: .85rem; margin-top: 3rem; color: #8da9c4; font-size: .65rem; font-weight: 700; letter-spacing: .12em; }
+.metaDivider { width: 3px; height: 3px; border-radius: 50%; background: #4c8fc8; }
+.heroOrb {
+  position: absolute; width: 380px; height: 380px; right: 10%; top: 50%;
+  transform: translateY(-50%); border: 1px solid rgba(92, 181, 255, .22);
+  border-radius: 50%; display: grid; place-items: center;
+  background: radial-gradient(circle, rgba(31, 126, 204, .18), transparent 68%);
+}
+.orbRing { position: absolute; inset: 35px; border: 1px dashed rgba(98,182,255,.42); border-radius: 50%; }
+.orbCore {
+  width: 150px; height: 150px; display: grid; place-items: center; text-align: center;
+  border-radius: 50%; color: #d9efff; font-weight: 800; letter-spacing: .12em;
+  background: linear-gradient(145deg, #164c79, #0a2038);
+  border: 1px solid rgba(120, 199, 255, .65); box-shadow: 0 0 60px rgba(0,140,255,.22);
+}
+.orbNodeOne, .orbNodeTwo, .orbNodeThree {
+  position: absolute; padding: .5rem .8rem; border: 1px solid rgba(100,185,255,.5);
+  border-radius: 999px; background: #102e4a; color: #a9d8ff; font-size: .65rem; font-weight: 800; letter-spacing: .1em;
+}
+.orbNodeOne { top: 45px; left: 40px; }
+.orbNodeTwo { right: 5px; top: 48%; }
+.orbNodeThree { bottom: 40px; left: 75px; }
+.section, .careerSection { max-width: 1280px; margin: 0 auto; padding: 5rem 2rem; }
+.sectionHeading { display: flex; align-items: end; justify-content: space-between; gap: 2rem; margin-bottom: 2rem; }
+.sectionHeading h2 { font-size: clamp(1.8rem, 3vw, 2.5rem); letter-spacing: -.035em; margin-bottom: .55rem; }
+.sectionHeading p { color: var(--ifm-color-emphasis-700); margin: 0; }
+.textLink { white-space: nowrap; font-weight: 700; color: var(--ifm-color-primary); }
+.capabilityGrid { display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 1rem; }
+.capabilityCard {
+  display: flex; flex-direction: column; min-height: 270px; padding: 1.65rem;
+  border: 1px solid var(--ifm-color-emphasis-200); border-radius: 14px;
+  color: var(--ifm-font-color-base); text-decoration: none !important;
+  background: var(--ifm-background-surface-color); transition: transform .2s, border-color .2s, box-shadow .2s;
+}
+.capabilityCard:hover { transform: translateY(-4px); border-color: #168fff; box-shadow: 0 14px 35px rgba(0,70,130,.09); }
+.cardNumber { color: #168fff; font-size: .75rem; font-weight: 800; letter-spacing: .12em; margin-bottom: 1.2rem; }
+.capabilityCard h3 { font-size: 1.25rem; margin: 0 0 .2rem; }
+.zhTitle { display: block; color: var(--ifm-color-emphasis-600); font-size: .85rem; }
+.capabilityCard p { margin: 1rem 0 0; font-size: .91rem; }
+.chinese { color: var(--ifm-color-emphasis-600); font-size: .86rem !important; }
+.topics { color: var(--ifm-color-emphasis-600); font-size: .72rem; margin-top: auto; padding-top: 1.4rem; }
+.cardLink { color: var(--ifm-color-primary); font-size: .82rem; font-weight: 700; margin-top: .9rem; }
+.careerSection { max-width: none; padding-left: max(2rem, calc((100vw - 1280px) / 2)); padding-right: max(2rem, calc((100vw - 1280px) / 2)); background: var(--ifm-color-emphasis-100); }
+.careerGrid { display: grid; grid-template-columns: repeat(4, minmax(0, 1fr)); gap: 1rem; }
+.careerCard { padding: 1.35rem; background: var(--ifm-background-surface-color); border: 1px solid var(--ifm-color-emphasis-200); border-radius: 12px; }
+.careerIndex { color: #168fff; font-size: .75rem; font-weight: 800; }
+.careerCard h3 { font-size: 1.05rem; margin: .8rem 0 .25rem; }
+.careerCard p { margin: 1rem 0 0; color: var(--ifm-color-emphasis-700); font-size: .85rem; line-height: 1.65; }
+.projectSection {
+  max-width: 1280px; margin: 0 auto; padding: 5rem 2rem;
+  display: grid; grid-template-columns: 1fr 1fr; gap: 4rem; align-items: center;
+}
+.projectSection h2 { font-size: clamp(1.8rem, 3vw, 2.5rem); letter-spacing: -.035em; }
+.projectCopy > p { color: var(--ifm-color-emphasis-700); line-height: 1.8; }
+.projectChinese { font-weight: 700; color: var(--ifm-font-color-base) !important; }
+.projectCopy .button { margin-top: .8rem; }
+.projectVisual {
+  padding: 1.5rem; border-radius: 16px; background: linear-gradient(145deg, #081b30, #102f4c);
+  display: flex; flex-direction: column; align-items: center; color: #fff;
+}
+.pipelineNode {
+  width: min(100%, 330px); text-align: center; padding: .9rem; border: 1px solid rgba(93,183,255,.55);
+  border-radius: 9px; background: rgba(20,75,119,.55); font-size: .88rem; font-weight: 700;
+}
+.pipelineNode small { color: #9dc9ec; font-size: .75rem; font-weight: 400; }
+.pipelineArrow { color: #5bb4ff; padding: .25rem; font-size: 1.2rem; }
+@media (max-width: 996px) {
+  .hero { padding: 4rem 2rem; }
+  .heroOrb { opacity: .28; right: -120px; }
+  .careerGrid { grid-template-columns: repeat(2, minmax(0, 1fr)); }
+}
+@media (max-width: 650px) {
+  .hero { min-height: 570px; }
+  .heroOrb { width: 260px; height: 260px; right: -130px; top: 72%; }
+  .orbCore { width: 105px; height: 105px; font-size: .75rem; }
+  .orbRing { inset: 22px; }
+  .heroMeta { gap: .5rem; font-size: .55rem; }
+  .section, .careerSection, .projectSection { padding: 3.5rem 1.2rem; }
+  .sectionHeading { display: block; }
+  .textLink { display: inline-block; margin-top: 1rem; }
+  .capabilityGrid, .careerGrid, .projectSection { grid-template-columns: 1fr; }
+  .projectSection { gap: 2rem; }
+}
