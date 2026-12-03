@@ -439,4 +439,4 @@ Memory systems should apply data minimization, access control, retention policie
 
 ## Next Lesson
 
-[Agent Execution Loops](./agent-execution-loops.md)
+[Agent Execution Loops](./agent-execution-loop.md)

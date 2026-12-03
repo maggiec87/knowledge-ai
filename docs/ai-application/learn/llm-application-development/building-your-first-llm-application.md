@@ -984,4 +984,4 @@ The next step is to make the application more knowledgeable and reliable by conn
 
 ## Next Module
 
-[Module 4 — RAG Engineering](../module-4-rag-engineering/overview.md)
+[Module 4 — RAG Engineering](../rag-engineering/introduction-to-retrieval-augmented-generation.md)
