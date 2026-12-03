@@ -9,10 +9,10 @@ const config: Config = {
   tagline: 'A Learning & Engineering Hub for AI Knowledge Systems',
   favicon: 'img/logo.svg',
 
-  url: 'https://your-domain.example',
-  baseUrl: '/',
-  organizationName: 'your-github-username',
-  projectName: 'ai-knowledge-engineering-lab',
+  url: 'https://maggiec87.github.io',
+  baseUrl: '/knowledge-ai/',
+  organizationName: 'maggiec87',
+  projectName: 'knowledge-ai',
 
   onBrokenLinks: 'throw',
 
